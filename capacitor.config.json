@@ -1,0 +1,11 @@
+{
+  "appId": "com.lilias.houseofinasal",
+  "appName": "Lilia's - House of Inasal",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
